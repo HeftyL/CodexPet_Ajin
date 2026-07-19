@@ -2,6 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Codex Pet v2](https://img.shields.io/badge/Codex%20Pet-v2-orange)
+[![Codex Pets](https://img.shields.io/badge/Codex%20Pets-在线下载-7dbd32)](https://codex-pets.net/#/pets/ajin)
 
 阿烬是一只由温暖火焰凝成的幼态小墨凰：安静、好奇，会轻轻陪在主人身边。
 
@@ -27,6 +28,18 @@ Ajin is a warm little ink-phoenix made of fire—a calm, curious companion for C
 <img src="assets/contact-sheet.png" width="900" alt="Ajin full animation contact sheet">
 
 </details>
+
+## 在线浏览与下载 / Browse & download online
+
+无需克隆 GitHub 仓库，也可以在 Codex Pets 社区页面预览、分享并下载阿烬：
+
+**[在 Codex Pets 查看并下载阿烬 →](https://codex-pets.net/#/pets/ajin)**
+
+1. 打开页面，查看动画预览，然后点击 **Download sprite kit** 下载 `.codex-pet.zip` 安装包。
+2. 解压安装包，把其中的 `pet.json` 和 `spritesheet.webp` 放进 `~/.codex/pets/ajin/`；Windows 对应 `%USERPROFILE%\.codex\pets\ajin\`。
+3. 重新打开 Codex，在宠物列表中选择 **Ajin / 阿烬**。网页也提供可复制的终端安装命令。
+
+You can also preview, share, and download Ajin from the [Codex Pets community page](https://codex-pets.net/#/pets/ajin). Download the `.codex-pet.zip` package, extract `pet.json` and `spritesheet.webp` into `~/.codex/pets/ajin/`, then restart Codex and select **Ajin** from the pet list.
 
 ## 安装 / Install
 
